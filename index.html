@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maliks's Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="player">
+
+        <!-- Album cover -->
+        <div class="cover">
+            <img id="cover" src="/jcole.jpeg">
+        </div>
+
+        <!-- Song info -->
+        <div class="song-info">
+            <h2 id="title">Let Go My Hand</h2>
+            <p id="artist">J. Cole</p>
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-container">
+            <span id="current-time">0:00</span>
+            <input type="range" id="progress" value="0" min="0" max="100">
+            <span id="duration">0:00</span>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="prev">⏮</button>
+            <button id="play">▶</button>
+            <button id="next">⏭</button>
+        </div>
+
+        <audio id="audio"></audio>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #121212;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.player {
+    width: 500px;
+    background: #181818;
+    border-radius: 16px;
+    padding: 30px;
+    color: white;
+
+}
+
+.cover img {
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+
+}
+
+.song-info {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.song-info h2 {
+    font-size: 18px;
+}
+
+.song-info p {
+    font-size: 14px;
+    color: #b3b3b3;
+}
+
+/* Progress bar */
+.progress-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+#progress {
+    flex: 1;
+    appearance: none;
+    height: 4px;
+    background: #535353;
+    border-radius: 5px;
+}
+
+#progress::-webkit-slider-thumb {
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    background: #1db954;
+    border-radius: 50%;
+}
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+#play {
+    font-size: 36px;
+}
